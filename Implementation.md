@@ -44,15 +44,15 @@ add_filter('rootstrap/sequences', function($sequences){
 });
 
 ```
-If you'd prefer to create the panel, sections, controls and tabs all in one place rather than using the filter, you can also create a new tabs group with the Rootstrap\Tabs\Sequences class directly:
+If you'd prefer to create the panel, sections, controls and tabs all in one place rather than using the filter, you can also create a new tabs group with the Rootstrap\Sequence class directly:
 
 ```
-use Rootstrap\Sequences\Sequences;
+use Rootstrap\Sequences\Sequence;
 use WP_Customize_Preview;
 
 // Inside a customize_register callback,
 // after creating panels, sections, controls, etc
-$my_tabs = new Sequences( WP_Customize_Preview $manager, [
+$my_tabs = new Sequence( WP_Customize_Preview $manager, [
 
     // The sequences group title
     'title' => __('My Sequences Title', 'my-project'),
