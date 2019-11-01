@@ -1,1 +1,1 @@
-The Rootstrap Sequences module allows you to create a "previous/next" type interface within sections in the customizer control panel.
+Rootstrap is a collection of modules for use in a project using the Hybrid Core library. Rootstrap Sequences is a module for adding "prev/next" type navigation for sections in the Customizer. 
