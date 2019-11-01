@@ -1,6 +1,3 @@
-Rootstrap is a collection of modules for use in a project using the Hybrid Core library. Rootstrap Sequences is a module for adding "prev/next" type navigation for sections in the Customizer. 
-
-## Installation
 
 Rootstrap Sequences can be installed via Composer. This is the preferred method, as it also handles class autoloading. If you install with git clone or manual download, you will need to provide your own autoloading class using the PSR-4 specification or compatible. 
 
